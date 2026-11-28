@@ -110,6 +110,14 @@
             "type": "EXPORTER",
             "docsURL": "",
             "bugsURL": "https://feedback.adobedimension.com/forums/552760-adobe-dimension-bugs"
+        },
+        {
+            "generator": "TRELLIS-2.com*",
+            "name": "TRELLIS-2.com 3D Converter",
+            "author": "TRELLIS-2.com (Independent)",
+            "type": "CONVERTER",
+            "docsURL": "https://trellis-2.com/free-tools/3d-converter",
+            "bugsURL": "https://trellis-2.com/contact"
         }
     ]
 }
