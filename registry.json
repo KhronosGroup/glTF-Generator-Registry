@@ -110,6 +110,14 @@
             "type": "EXPORTER",
             "docsURL": "",
             "bugsURL": "https://feedback.adobedimension.com/forums/552760-adobe-dimension-bugs"
+        },
+        {
+            "generator": "CLIPER *",
+            "name": "CLIPER WebGL model ripper",
+            "author": "CLIPER (Chrome extension)",
+            "type": "EXPORTER",
+            "docsURL": "https://github.com/dhhdhdxhxhx252-alt/cliper",
+            "bugsURL": "https://github.com/dhhdhdxhxhx252-alt/cliper/issues"
         }
     ]
 }
